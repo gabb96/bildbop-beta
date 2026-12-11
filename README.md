@@ -195,8 +195,17 @@ controllers, please report whether it works.
 | **Mac** | any printer in System Settings | install DNP's Mac driver or Gutenprint: Shutterpop picks the paper size and cuts 4 × 6 sheets into two 2 × 6 strips |
 | **Windows** | any installed printer, through its own driver | install DNP's Windows driver: Shutterpop picks the paper by name; turn on the 2-inch cut in the printer's Printing preferences if the driver has no strip paper |
 | **Linux** | any printer CUPS knows (the desktop's printer settings) | Gutenprint's DS-RX1 driver (`printer-driver-gutenprint`): Shutterpop picks the paper size and cuts strips, as on the Mac |
-| **iPad, iPhone** | AirPrint | share the printer from a Mac (System Settings › General › Sharing › Printer Sharing) or use an AirPrint print server; AirPrint can't ask for the cut |
+| **iPad, iPhone** | AirPrint, over the network only: a printer plugged in by USB is not seen | connect it to an AirPrint print server, or to a Mac sharing it (System Settings › General › Sharing › Printer Sharing); AirPrint can't ask for the cut |
 | **Android** | Android's print window (Mopria or the maker's print service) | share it from a computer or print server on the network |
+
+**iPad and iPhone can't use a printer plugged in by USB.** iPadOS and iOS print only
+through AirPrint, which finds printers on the network, and they don't let apps drive a
+USB printer themselves. A printer connected straight to the iPad or iPhone is never
+seen, whatever the cable or adapter. Put it on the network instead: an AirPrint print
+server (DNP's Wireless Print Server or WCM Plus, AirCastPro, or a Raspberry Pi running
+CUPS), or a Mac sharing it. Strips then come out uncut, two on one 4 × 6 sheet.
+Direct USB printing to DNP printers is planned for iPads with an M-series chip (M1 or
+later): they are the only iPads that allow an app its own USB printer driver.
 
 Printing → **Test print** prints the current layout with sample photos.
 
