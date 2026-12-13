@@ -50,6 +50,14 @@ From the [latest release](https://github.com/gabb96/shutterpop-beta/releases/lat
 | Linux on ARM (Raspberry Pi 4 / 5 …) | [Shutterpop-linux-arm64.tar.gz](https://github.com/gabb96/shutterpop-beta/releases/latest/download/Shutterpop-linux-arm64.tar.gz) | the same, 64-bit |
 | Android phone or tablet | [Shutterpop-android.apk](https://github.com/gabb96/shutterpop-beta/releases/latest/download/Shutterpop-android.apk) | Android 10 or later |
 
+**Shutterpop Companion**, to use a phone as the booth's camera (see
+[A phone as the camera](#a-phone-as-the-camera-shutterpop-companion)):
+
+| Phone | Download | Needs |
+|---|---|---|
+| Android phone | [Shutterpop-Companion-android.apk](https://github.com/gabb96/shutterpop-beta/releases/latest/download/Shutterpop-Companion-android.apk) | Android 13 or later |
+| iPhone | [Shutterpop-Companion.ipa](https://github.com/gabb96/shutterpop-beta/releases/latest/download/Shutterpop-Companion.ipa) | iOS 17 or later, sideloaded like Shutterpop ([how](#installing-on-ipad-and-iphone)) |
+
 Older versions are on the [releases page](https://github.com/gabb96/shutterpop-beta/releases).
 
 None of the apps comes from a store yet, so each system asks once whether to trust it:
@@ -348,8 +356,9 @@ with **Android** (Shutterpop Companion 1.15, Android 13 or later) and **iPhone**
 
 ### Set it up
 
-1. Install and open Shutterpop Companion on the phone. (The companion app is still
-   being tested and isn't published yet.)
+1. Install and open Shutterpop Companion on the phone: the APK on Android, the `.ipa`
+   on an iPhone (sideloaded the same way as Shutterpop). Both are in the
+   [Download](#download) section.
 2. In Shutterpop, open **Camera** and set **Photos from** to **Companion**.
 3. Under **Phone**, choose **Android** or **iPhone**. Only phones of that kind are
    listed.
@@ -410,7 +419,10 @@ pick one under **Phone**.
 ### Limits
 
 - An iPhone must keep the companion **open on its screen**: iOS stops the camera when
-  the app is in the background or the phone is locked. Keep it charging.
+  the app is in the background or the phone is locked. Keep it charging. The
+  companion keeps the screen on and dims it after 10 seconds without a touch; touch it
+  to wake it. To stop guests leaving the app, tap **Set up Guided Access** in the
+  companion and follow its three steps.
 - An iPhone connects to an iPad over **Wi-Fi only**, and the iPhone app has no
   Bluetooth.
 - An Android phone keeps working with its screen locked, as a camera service.
