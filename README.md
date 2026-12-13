@@ -2,18 +2,17 @@
 
 # Shutterpop (beta)
 
-A free photo booth app for **Mac, iPad, iPhone, Windows, Linux and Android**. Guests
+A photo booth app for **Mac, iPad, iPhone, Windows, Linux and Android**. Guests
 make photo strips, GIFs and boomerangs; you design the prints and the welcome screen,
-pick the camera and the printer, and lock the booth with a PIN. No subscription, no
-account, and your photos stay on your device.
+pick the camera and the printer, and lock the booth with a PIN. No account needed, and
+your photos stay on your device.
 
 This guide is for **1.0 Beta 2**. It's a beta: please tell us what works and what
 breaks (which cameras, printers and devices you tried) in
 [Issues](https://github.com/gabb96/shutterpop-beta/issues).
 
-☕ If Shutterpop made your event better, you can support it at
-**[buymeacoffee.com/shutterpop](https://buymeacoffee.com/shutterpop)**: it keeps the app
-free and pays for test cameras and printers.
+The beta is free to download and try. Shutterpop will be a paid app once it leaves
+beta.
 
 ![The Overview page on the Mac](images/mac-overview.png)
 
@@ -289,7 +288,7 @@ fresh one.
 
 ### About
 
-The version, **Buy me a coffee**, where things are saved, and **Experimental
+The version, where things are saved, and **Experimental
 features**. Turn on **Show experimental features** to try features still being
 tested (for now, Direct Wi-Fi between a Mac and an iPhone). They may not work as
 intended: don't rely on them at an event without trying them first.
