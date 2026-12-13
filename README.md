@@ -2,56 +2,74 @@
 
 # Shutterpop (beta)
 
-A free photo booth for **Mac, iPad, iPhone, Windows, Linux and Android**: photo strips,
-GIFs and boomerangs, with a print layout editor, filters and looks, a guest mode with a
-PIN lock, printing (DNP photo printers included) and sharing. No subscription.
+A free photo booth app for **Mac, iPad, iPhone, Windows, Linux and Android**. Guests
+make photo strips, GIFs and boomerangs; you design the prints and the welcome screen,
+pick the camera and the printer, and lock the booth with a PIN. No subscription, no
+account, and your photos stay on your device.
 
-This is a **beta**. Please tell us what works and what breaks (which cameras, printers
-and devices you tried) in [Issues](https://github.com/gabb96/shutterpop-beta/issues).
+This guide is for **1.0 Beta 2**. It's a beta: please tell us what works and what
+breaks (which cameras, printers and devices you tried) in
+[Issues](https://github.com/gabb96/shutterpop-beta/issues).
 
 ☕ If Shutterpop made your event better, you can support it at
 **[buymeacoffee.com/shutterpop](https://buymeacoffee.com/shutterpop)**: it keeps the app
 free and pays for test cameras and printers.
 
-![The overview page on the Mac](images/mac-overview.png)
+![The Overview page on the Mac](images/mac-overview.png)
 
-| Print layout editor | The booth | A finished strip |
+| Design: the print | Design: the welcome screen | A finished print |
 |---|---|---|
-| ![Print layout](images/mac-layout.png) | ![Welcome screen](images/mac-welcome.png) | ![Result screen](images/mac-result.png) |
+| ![The print editor](images/mac-layout.png) | ![The welcome screen editor](images/mac-welcome-editor.png) | ![The result screen](images/mac-result.png) |
 
-| iPad (portrait) | iPhone | Windows |
-|---|---|---|
-| ![iPad](images/ipad-portrait.png) | ![iPhone](images/iphone-overview.png) | ![Windows](images/windows-overview.png) |
+## Contents
+
+- [Download](#download)
+- [Installing on iPad and iPhone](#installing-on-ipad-and-iphone)
+- [Setting up an event](#setting-up-an-event)
+- [The pages, one by one](#the-pages-one-by-one)
+- [Cameras](#cameras)
+- [A phone as the camera (Shutterpop Companion)](#a-phone-as-the-camera-shutterpop-companion)
+- [Bluetooth lights](#bluetooth-lights)
+- [Printers](#printers)
+- [Sharing and saving](#sharing-and-saving)
+- [Running the booth at an event](#running-the-booth-at-an-event)
+- [Where things are](#where-things-are)
+- [Troubleshooting](#troubleshooting)
+- [Feedback](#feedback)
 
 ## Download
 
 From the [latest release](https://github.com/gabb96/shutterpop-beta/releases/latest):
 
-| Device | File | Needs |
+| Device | Download | Needs |
 |---|---|---|
-| Mac (Apple silicon) | `Shutterpop-mac.zip` | macOS 11 or later |
-| iPad or iPhone | `Shutterpop.ipa` | iPadOS / iOS 16 or later, sideloaded ([how](#installing-on-ipad-and-iphone)) |
-| Windows PC (Intel / AMD) | `Shutterpop-windows-x64.zip` | Windows 10 or 11, 64-bit |
-| Windows on ARM (Snapdragon) | `Shutterpop-windows-arm64.zip` | Windows 11 on ARM |
-| Linux PC (Intel / AMD) | `Shutterpop-linux-x64.tar.gz` | a desktop with X11 or Wayland and OpenGL; glibc 2.35 or later (Ubuntu 22.04, Debian 12, Fedora 36 …) |
-| Linux on ARM (Raspberry Pi 4 / 5 …) | `Shutterpop-linux-arm64.tar.gz` | the same, 64-bit |
-| Android phone or tablet | `Shutterpop-android.apk` | Android 10 or later |
+| Mac (Apple silicon) | [Shutterpop-mac.zip](https://github.com/gabb96/shutterpop-beta/releases/latest/download/Shutterpop-mac.zip) | macOS 11 or later |
+| iPad or iPhone | [Shutterpop.ipa](https://github.com/gabb96/shutterpop-beta/releases/latest/download/Shutterpop.ipa) | iPadOS / iOS 16 or later, sideloaded ([how](#installing-on-ipad-and-iphone)) |
+| Windows PC (Intel / AMD) | [Shutterpop-windows-x64.zip](https://github.com/gabb96/shutterpop-beta/releases/latest/download/Shutterpop-windows-x64.zip) | Windows 10 or 11, 64-bit |
+| Windows on ARM (Snapdragon) | [Shutterpop-windows-arm64.zip](https://github.com/gabb96/shutterpop-beta/releases/latest/download/Shutterpop-windows-arm64.zip) | Windows 11 on ARM |
+| Linux PC (Intel / AMD) | [Shutterpop-linux-x64.tar.gz](https://github.com/gabb96/shutterpop-beta/releases/latest/download/Shutterpop-linux-x64.tar.gz) | a desktop with X11 or Wayland and OpenGL; glibc 2.35 or later (Ubuntu 22.04, Debian 12, Fedora 36 …) |
+| Linux on ARM (Raspberry Pi 4 / 5 …) | [Shutterpop-linux-arm64.tar.gz](https://github.com/gabb96/shutterpop-beta/releases/latest/download/Shutterpop-linux-arm64.tar.gz) | the same, 64-bit |
+| Android phone or tablet | [Shutterpop-android.apk](https://github.com/gabb96/shutterpop-beta/releases/latest/download/Shutterpop-android.apk) | Android 10 or later |
+
+Older versions are on the [releases page](https://github.com/gabb96/shutterpop-beta/releases).
 
 None of the apps comes from a store yet, so each system asks once whether to trust it:
 
 - **Mac:** unzip, move Shutterpop to Applications, then right-click it › **Open** ›
   **Open**. (Or in Terminal: `xattr -dr com.apple.quarantine /Applications/Shutterpop.app`.)
+  To use a phone as the camera over Wi-Fi, allow Shutterpop to find devices on your
+  local network when macOS asks.
 - **iPad and iPhone:** see [Installing on iPad and iPhone](#installing-on-ipad-and-iphone) below.
-- **Windows:** unzip anywhere and run `Shutterpop.exe`. If SmartScreen says
-  "Windows protected your PC", choose **More info › Run anyway**. Nothing else to
-  install. (Windows "N" editions need the Media Feature Pack for the camera.)
+- **Windows:** unzip anywhere and run `Shutterpop.exe`. If SmartScreen says "Windows
+  protected your PC", choose **More info › Run anyway**. Nothing else to install.
+  (Windows "N" editions need the Media Feature Pack for the camera.)
 - **Linux:** unpack it (`tar xzf Shutterpop-linux-x64.tar.gz`) and run
-  `Shutterpop/shutterpop`, or `Shutterpop/install.sh` to add it to your apps menu
-  (in `~/.local`, no root needed). The file picker uses `zenity` or `kdialog`;
-  for a webcam your user must be in the `video` group (most desktops already are).
+  `Shutterpop/shutterpop`, or `Shutterpop/install.sh` to add it to your apps menu (in
+  `~/.local`, no root needed). The file picker uses `zenity` or `kdialog`; for a webcam
+  your user must be in the `video` group (most desktops already are).
 - **Android:** open the `.apk` on the device and allow your browser or file app to
   install apps when asked (Settings › Apps › Special app access › Install unknown
-  apps).
+  apps). If an older beta won't update, uninstall it first (that removes its events).
 
 ## Installing on iPad and iPhone
 
@@ -97,117 +115,368 @@ You need a Mac or a Windows PC, a USB cable for the iPad or iPhone, and an Apple
 
 ## Setting up an event
 
-1. **All events › New event**, and give it a name (it can appear on the prints as `{event}`).
-2. **Capture modes:** choose Photo, GIF and/or Boomerang, how many photos, the countdowns.
-3. **Print layout:** start from a template or build your own: photos, text
-   (`{event}`, `{date}`, `{time}`), stickers, emoji, your logo, a background image.
-   Drag to place things; they snap to edges, centres and to the spacing between
-   photos, and **Space evenly** spreads the photos out. Paper: 2 × 6 in strips,
-   4 × 6 and 5 × 7 in prints either way round, 5 × 5 in square or a custom size;
-   two strips per 4 × 6 sheet.
+1. **All events › New event.** Rename it at the top of **Overview**; the name can
+   appear on prints and on the welcome screen as `{event}`.
+2. **Capture modes:** turn on Photo, GIF and/or Boomerang and set the countdowns.
+3. **Design › Print:** start from a template, import your own design or build one.
+   The number of photo slots is the number of photos per session.
+4. **Design › Welcome screen** (optional): make the first screen guests see your own.
+5. **Look & filters:** a filter, light, green screen, a sticker on every photo.
+6. **Camera:** where the photos come from: a webcam, a camera by USB, or a phone
+   running Shutterpop Companion.
+7. **Guest experience:** how long the finished photo stays on screen, a disclaimer,
+   and a **PIN** so guests can't leave the booth.
+8. **Printing** and **Sharing:** the printer, copies, limits, and the share button.
+9. Back on **Overview**, check the list under **Before guests arrive**, then press
+   **Start booth**. To leave the booth, press **Exit** (top right) and type the PIN.
 
-   **Your own design (Canva and the like):** **Import design…**, next to Templates at
-   the top of the editor, picks your design as a PNG with a transparent background
-   and the photo spaces left empty (in Canva: Download › PNG › Transparent
-   background, a Pro option). No transparency? Fill the photo spaces with pure green
-   (`#00FF00`) and download a PNG or JPEG. SVG works too; PDF doesn't. The empty
-   spaces become photo slots, in reading order, and the design lies on top of the
-   photos. The paper size comes from the design's shape. A design with no photo
-   spaces becomes the background.
+## The pages, one by one
 
-   **Your templates:** **Save as template** keeps the current layout under a name
-   (photos, text, stickers and background). It then shows under **Templates › Your
-   templates** for every event; × deletes one.
+The sidebar (a menu on a phone) has an event picker at the top, then the pages
+below. Every setting belongs to the current event, so two events can look and work
+differently.
 
-   **Stickers from the keyboard** (iPhone, iPad, Android): **+ Add › From keyboard**
-   opens the emoji keyboard; tap one of your saved stickers (or an emoji) to put it on
-   the layout.
+### Overview
 
-   **Zoom:** pinch, or ⌘ / Ctrl + scroll, to zoom in on the page; scroll, drag with
-   two fingers or drag the empty canvas to move around. The − / % / + buttons in the
-   canvas's corner zoom too; the percentage goes back to the whole page.
-4. **Look & filters:** a filter for everyone or a new one for each guest, or your own `.cube` LUT.
-5. **Camera:** pick the camera and its picture size (see Cameras below).
-6. **Guest experience:** a disclaimer each guest accepts, a PIN that guests need
-   to leave the booth, photographer mode, and when to go back to the start screen.
-7. **Printing** and **Sharing:** the printer, copies, printing automatically,
-   limits per photo or per event; the AirDrop / Share button.
-8. **Overview** checks everything; press **Start booth**. To leave the booth,
-   press **Exit** (top right) and enter the PIN if one is set.
+The event name (tap it to rename), a **Ready for guests** or **things to fix** badge,
+the live view, a preview of the print, and **Before guests arrive**: a check of the
+camera, capture modes, print layout, printer and PIN lock. Tap a line to go to its
+page. **Start booth** opens the booth.
 
-Every saved, printed or shared photo is also kept on the device (see *Where things are*).
+### Capture modes
+
+Each mode has its own switch and settings:
+
+- **Photo:** countdown before the first photo and between photos (1 to 10 s).
+  **Show each photo** shows each photo for a moment before the next countdown (turn
+  it off for quicker sessions). **Quick preview:** a phone camera sends a small
+  preview first, so the next countdown starts sooner, and the full photo follows in
+  the background. Its quality is under **Camera › Quality**. **Photos per session**
+  comes from the photo slots in the design.
+- **GIF:** the countdowns, 2 to 12 photos, the time per frame (50 to 1000 ms), and
+  **Play forward, then backward**.
+- **Boomerang:** the countdown, 2 to 12 photos, the loop length (0.3 to 3 s), and
+  **Play forward, then backward**.
+
+### Design
+
+Two editors, switched at the top: **Print** and **Welcome screen**. Both have undo
+and redo (⌘Z / Shift ⌘Z, or Ctrl on Windows and Linux).
+
+**The print**
+
+- **Templates** starts from a ready-made layout (it replaces the current one; undo
+  brings it back). **Save as template** keeps the current layout under a name; it
+  then shows under **Templates › Your templates** for every event.
+- **Import design…** uses your own design from Canva or similar: a PNG with a
+  transparent background and the photo spaces left empty (in Canva: Download › PNG ›
+  Transparent background, a Pro option). No transparency? Fill the photo spaces with
+  pure green (`#00FF00`) and use a PNG or JPEG. SVG works too; PDF doesn't. The empty
+  spaces become photo slots in reading order, the design lies on top of the photos,
+  and the paper size comes from the design's shape. A design with no photo spaces
+  becomes the background.
+- **Add:** Photo (a slot), Text, Sticker, Emoji, Image / logo. On iPad, iPhone and
+  Android, **From keyboard** puts an emoji or a saved sticker from the keyboard on
+  the page.
+- **Every element** has its position and size, alignment, bring forward / send
+  backward, **rotation**, **opacity** and **Lock** (a locked element can't be picked
+  or dragged on the page; unlock it in **Layers**).
+- **Photo slots:** a shape (4:3, 3:4, 1:1, 3:2, 16:9), rounded corners and a border.
+  Slots are filled in their numbered order; reorder the layers to change it.
+- **Text:** any font on the device, size, style, colour, alignment, and **text
+  effects**: letter spacing, outline, shadow, and a box behind the text. Insert
+  `{event}`, `{date}`, `{time}` or an emoji.
+- **Stickers:** heart, star, circle, box, plane, barcode, dotted line, in any colour
+  and opacity.
+- **Page:** the paper (2 × 6 in strip tall or wide, 4 × 6 and 5 × 7 in either way
+  round, 5 × 5 in square, or a custom size), the orientation, **Two per sheet** where
+  the paper allows it, and the background: a colour, a **gradient** (a second colour
+  and a direction) or an image.
+- **Colours:** every colour field has swatches, a hex field (`#305F72`) and your
+  recent colours.
+- **Space photos evenly** spreads three or more slots in a line. Elements snap to
+  edges, centres and the spacing between photos.
+- **Preview with** shows the page with sample photos or the last session's photos.
+- **Zoom:** pinch, or ⌘ / Ctrl + scroll; scroll, drag with two fingers or drag the
+  empty canvas to move around. The − / % / + buttons in the corner zoom too.
+- Shortcuts: ⌘D duplicates, Delete removes, the arrow keys nudge (Shift for more),
+  Shift + a corner keeps the proportions.
+
+**The welcome screen**
+
+![A designed welcome screen](images/mac-welcome-custom.png)
+
+Until you change it, the event uses the standard welcome screen. Change anything and
+it becomes this event's own; **Back to the standard screen** undoes that.
+
+- The **title** (`{event}`) and the **subtitle** are text elements: move them and
+  style them like text on the print.
+- **Behind:** the live view, or a colour, gradient or image. The **dark veil** (0 to
+  150 %) darkens the background so the text and cards stand out.
+- **Mode cards:** one card for each capture mode that is on, in a box you can move
+  and resize. Arrange them automatically, in a row or in a column, and set the card
+  colour, card opacity and icon colour.
+- Add text, stickers, emoji and images, as on the print.
+- The **Exit** button always stays at the top right.
+- **Preview** in landscape and portrait: everything is placed as a share of the
+  screen, so check both if the iPad may be turned.
+
+### Look & filters
+
+- **Filter:** the same for everyone, or a new one for each guest. Eight built-in
+  looks, or your own 3D LUT (**Custom .cube**).
+- **Light:** brightness and contrast.
+- **Green screen:** replaces a green backdrop with one of the backgrounds, with a
+  strength setting.
+- **Sticker on every photo:** a small sticker in the corner of each photo, GIF and
+  boomerang frame.
+
+The preview shows the live view with your settings.
+
+### Camera
+
+See [Cameras](#cameras) and [A phone as the camera](#a-phone-as-the-camera-shutterpop-companion).
+The page also has **Quality** and **Bluetooth lights**.
+
+**Quality**
+
+- **Booth preview: Fast, Balanced or Sharp.** With a phone camera and **Quick
+  preview** on, the phone first sends a preview of 640, 960 or 1600 pixels, shown at
+  once, and the photo for the print follows in the background. Other cameras send the
+  photo straight away.
+- **Print and stitching: Standard, High or Maximum.** Standard makes the print and
+  the saved image at 200 dpi (quicker to put together, send and share), High at
+  300 dpi, Maximum at 600 dpi from the photos as the camera takes them (sharpest,
+  slower). **Printers always get 300 dpi.**
+
+### Guest experience
+
+![The Guest experience page](images/mac-guests.png)
+
+- **Photographer mode:** one photo, taken straight away with no countdown, for
+  someone walking around with the booth.
+- **Final preview:** the finished photo or GIF at the end, with its print and share
+  buttons. **Show it for** 15 s, 30 s, 1 min, 2 min or 5 min, then back to the start
+  screen once nobody touches the screen; **Never** waits for a guest to tap **Done**.
+  **Save to a file automatically** (Android: **Save to the gallery automatically**)
+  saves each one without anyone tapping Save. On iPad and iPhone, **Save to Photos
+  automatically** adds each one to the photo library too (iOS asks for permission
+  the first time).
+- **Disclaimer:** a text each guest accepts before they start.
+- **PIN lock:** at least 4 digits. Guests need it to leave the booth.
+
+On Windows and Linux this page has only the **PIN lock** for now.
+
+### Printing
+
+The printer, **Copies** (1 to 4 sheets each time), **Print automatically** (as soon as
+the print is ready; otherwise guests tap Print), **Prints per photo** and **Prints for
+this event** (set it to the paper you have), the count printed so far with **Reset
+count**, and **Print test**, which prints your layout with sample photos (test prints
+aren't counted). See [Printers](#printers).
+
+### Sharing
+
+The **AirDrop** button (Mac) or **Share** button (iPad, iPhone, Android) on the result
+screen, and where every photo is kept. Photo mode shares the print as a PNG; GIF and
+boomerang share the animation as a GIF. Windows and Linux have no share button: use
+**Save** on the result screen.
+
+### All events
+
+Every event as a card: **Open**, **Duplicate** or **Delete**. **New event** starts a
+fresh one.
+
+### About
+
+The version, **Buy me a coffee**, where things are saved, and **Experimental
+features**. Turn on **Show experimental features** to try features still being
+tested (for now, Direct Wi-Fi between a Mac and an iPhone). They may not work as
+intended: don't rely on them at an event without trying them first.
 
 ## Cameras
 
-| | Webcam | Built-in camera | DSLR / mirrorless |
+On the **Camera** page, **Photos from** picks where the photos come from:
+
+- **Mac:** **Camera | Companion**. Beside **Camera**, one menu lists the webcams, then
+  the **cameras by USB**: **gphoto2 (most brands)** and **macOS (Canon, Nikon, Sony,
+  Fujifilm)**.
+- **iPad and iPhone:** **Webcam | Camera by USB | Companion**.
+- **Android and Linux:** **Webcam | Camera by USB**.
+- **Windows:** webcams only.
+
+| | Webcam | Built-in camera | DSLR / mirrorless by USB |
 |---|---|---|---|
-| **Mac** | any | FaceTime camera | gphoto2 (`brew install gphoto2`, most brands), or Canon, Nikon, Sony or Fujifilm through macOS's own camera support |
-| **iPad, iPhone** | USB webcams and Android phones in webcam mode (iPad, iPadOS 17+) | front and back | Canon, Nikon, Sony or Fujifilm over USB-C: shutter, ISO, aperture, shutter speed, exposure, white balance; live view on Canon, Nikon and Sony (Fujifilm: the webcam shows the live view) |
-| **Windows** | any | laptop camera | through the maker's webcam software (Canon EOS Webcam Utility, Sony Imaging Edge Webcam, Nikon Webcam Utility …), then picked as a webcam |
-| **Linux** | any (MJPEG or YUYV) | laptop camera | gphoto2 (`sudo apt install gphoto2`, most brands) |
-| **Android** | USB webcams where the device supports them (Android 14+) | front and back | Canon, Nikon, Sony or Fujifilm over USB-C (or an OTG adapter): the same controls as the iPad |
+| **Mac** | any | FaceTime camera | gphoto2 (most brands; Shutterpop offers to install it with Homebrew), or Canon, Nikon, Sony or Fujifilm through macOS's own camera support |
+| **iPad, iPhone** | USB webcams and Android phones in webcam mode (iPad, iPadOS 17 or later) | front and back | Canon, Nikon, Sony or Fujifilm over USB-C (or Apple's camera adapter) |
+| **Windows** | any | laptop camera | through the maker's webcam software (Canon EOS Webcam Utility, Sony Imaging Edge Webcam …), then picked as a webcam |
+| **Linux** | any (Video4Linux2) | laptop camera | gphoto2 (`sudo apt install gphoto2`, most brands) |
+| **Android** | USB webcams where the device supports them (Android 14 or later) | front and back | Canon, Nikon, Sony or Fujifilm over USB-C (or an OTG adapter) |
 
-**Flash.** On a phone or tablet, when the camera in use has a flash on its side
-(the back camera, mostly), Shutterpop lights it from the last second of the
-countdown until the photo is taken, so the camera has time to set its exposure.
-Turn it off with **Camera › Flash**; the switch shows only for a camera with a flash.
+**Webcam settings:** the resolution (Automatic picks the best up to 1080p), **Mirror
+the live view**, and **Rotation** for a camera mounted sideways or upside down.
 
-For a Canon EOS on the Mac, iPad, iPhone or Android: set Image quality to a JPEG option
-(RAW + JPEG is fine). If it won't fire, it couldn't focus: switch the lens to MF.
-On Android, tap OK when it asks whether Shutterpop may use the camera; when the
-camera is plugged in, Android also offers to open Shutterpop.
+**Flash.** When the camera in use has a flash (the back camera of a phone or tablet,
+mostly), Shutterpop lights it from the last second of the countdown until the photo
+is taken. Turn it off with **Camera › Flash**; the switch shows only for a camera with
+a flash.
 
-Other brands on the iPad, iPhone, Android or the Mac's built-in connection:
+**A camera by USB** takes sharper photos. Its card shows the camera's state, a
+**Refresh** button, **Focus** when the camera allows it, and the settings it shares
+(greyed-out ones follow the camera's mode dial). **Live view** comes from the camera or
+from a webcam; with a webcam, guests see the webcam and the camera only takes the
+photos.
 
-- **Nikon:** nothing to set. Photos come from the camera's memory, so keep
-  Image quality on a JPEG option.
-- **Sony:** set the camera's USB connection to **PC Remote** (in its USB
-  connection menu) before connecting.
-- **Fujifilm:** turn on **USB tether shooting** in the camera's connection
-  settings. Live view then comes from the webcam: turn off "Live view from the
-  camera" in Camera settings.
+- **Canon:** set Image quality to a JPEG option (RAW + JPEG is fine). If it won't
+  fire, it couldn't focus: switch the lens to MF.
+- **Nikon:** nothing to set. Keep Image quality on a JPEG option.
+- **Sony:** set the camera's USB connection to **PC Remote** before connecting.
+- **Fujifilm:** turn on **USB tether shooting**. The live view comes from a webcam.
+- Quit Image Capture, Photos and the maker's own app: only one app can use the camera.
+- On Android, tap OK when it asks whether Shutterpop may use the camera.
 
-Nikon, Sony and Fujifilm support is new and hasn't been tried on those cameras
-yet: please report how yours does, with the log attached (`camera.log`, see
-*Where things are*).
+Nikon, Sony and Fujifilm support hasn't been tried on those cameras yet. If one
+misbehaves, send the log (`camera.log`, see [Where things are](#where-things-are)).
+
+## A phone as the camera (Shutterpop Companion)
+
+![The Camera page with Companion chosen](images/mac-camera-companion.png)
+
+On a **Mac** or an **iPad**, a phone running **Shutterpop Companion** can take the
+photos with its own camera, lenses and flash, and stream a sharp live view. It works
+with **Android** (Shutterpop Companion 1.15, Android 13 or later) and **iPhone** (iOS
+17 or later). Windows, Linux and Android booths can't use a phone camera yet.
+
+### Set it up
+
+1. Install and open Shutterpop Companion on the phone. (The companion app is still
+   being tested and isn't published yet.)
+2. In Shutterpop, open **Camera** and set **Photos from** to **Companion**.
+3. Under **Phone**, choose **Android** or **iPhone**. Only phones of that kind are
+   listed.
+4. Under **Connect by**, choose the link. Only the links that work between this device
+   and that phone are shown:
+
+   | | Android | iPhone |
+   |---|---|---|
+   | **Mac** | USB cable, Wi-Fi, Bluetooth | USB cable, Wi-Fi (Direct Wi-Fi with experimental features on) |
+   | **iPad** | USB cable, Wi-Fi, Bluetooth | Wi-Fi only |
+
+5. Follow the numbered steps under it:
+   - **USB cable, Android** (best: the sharpest, quickest live view, and no code):
+     plug the phone in with a USB-C data cable, choose **USB cable** in the companion
+     and turn on **USB tethering** (the companion has a button for it). An iPad needs
+     tethering in **NCM** mode: see [Troubleshooting](#troubleshooting).
+   - **USB cable, iPhone on a Mac** (best, no code): plug the iPhone in, tap **Trust**
+     if it asks, and open the companion.
+   - **Wi-Fi:** put the phone and the Mac or iPad on the same Wi-Fi network, choose
+     **Wi-Fi** in the companion (an iPhone listens on Wi-Fi by itself), and type the
+     **4-digit pairing code** the phone shows. Android phones and iPhones each have
+     their own code field, so switching between them doesn't lose the code.
+   - **Bluetooth** (Android only): choose **Bluetooth** in the companion and accept the
+     pairing request on both devices the first time. It's slow: use it only when
+     there's no cable or Wi-Fi, and keep **Booth preview** on Fast.
+   - **Direct Wi-Fi (experimental, iPhone on a Mac):** the Mac can stay on another
+     network. On the iPhone, keep Wi-Fi on but off any network, open the companion
+     and type its code. The live view is less smooth. Shows only when **About ›
+     Experimental features** is on.
+
+When it connects, the card shows the phone's name. If several phones are found,
+pick one under **Phone**.
+
+### Using it
+
+- **Lens:** Front, Fisheye (ultra-wide), Back and Zoom (telephoto), whichever the
+  phone has, with every lens in the menu below.
+- **Rotation:** Automatic follows the phone's sensor. For a phone on a stand, pick a
+  fixed rotation: photos and video then stay upright even with the phone's screen
+  locked.
+- **Live view:** from the phone (HEVC video over the cable or Wi-Fi, a small picture
+  over Bluetooth) or from a webcam. The card shows live figures: pictures a second,
+  size, speed.
+- **Live view quality:** High (1080p), Medium (720p) or Low (540p). Pick a lower one on
+  a slow or busy Wi-Fi; photos keep their full quality.
+- **Flash, exposure, photo size:** in the same card, sent to the phone. They are kept
+  with the event and sent again each time the phone connects.
+- **Photos:** with **Quick preview** on (Capture modes › Photo), the booth shows a
+  quick preview at once and fetches the full photo in the background.
+
+### Searching and reconnecting
+
+- Shutterpop searches twice. If no phone turns up, it waits: press **Refresh**.
+- A connected phone that drops (a cable pulled, Wi-Fi hiccup) is reconnected by
+  itself, and a photo in transfer is picked up again.
+- After a crash or a restart, Shutterpop goes back to the last phone it used.
+
+### Limits
+
+- An iPhone must keep the companion **open on its screen**: iOS stops the camera when
+  the app is in the background or the phone is locked. Keep it charging.
+- An iPhone connects to an iPad over **Wi-Fi only**, and the iPhone app has no
+  Bluetooth.
+- An Android phone keeps working with its screen locked, as a camera service.
+- After three wrong codes an Android phone pauses pairing for a while (longer each
+  time) and, if it uses a random code, shows a new one: type the code on its screen
+  and press **Refresh**.
 
 ## Bluetooth lights
 
 LED strips around the booth can flash with each photo. Under **Camera › Bluetooth
-lights**, press **Scan**, turn on the strips to use (one or more), then choose the flash
-colour and brightness; **Test flash** lights them for a second. They light up from the
-last second of the countdown until the photo is taken, whether or not the camera has a
-flash, and go dark afterwards, or show a dim idle colour if you pick one. A strip that
-is out of reach at the moment of the shot is skipped; the photo never waits for it.
+lights**, press **Scan**, turn on the strips to use (one or more), then choose the
+**flash colour** and **brightness**, and an optional **idle colour** shown dimmed
+between photos. **Test flash** lights them for a second. They light up from the last
+second of the countdown until the photo is taken, and a strip out of reach at that
+moment is skipped: the photo never waits for it.
 
 Supported controllers: BanlanX SP630E to SP64AE, SP611E, SP617E, SP620E, SP621E,
 SP613E, SP614E, SP623E and SP624E, LED Hue (SP110E) and LED Chord (SP107E). Zengge /
-LEDnet Bluetooth-mesh and Wi-Fi controllers are not supported. Bluetooth needs to be
-on, and the app asks permission the first time. Not on Android yet.
-
-This is new and hasn't been tried with real strips yet: if you have one of these
-controllers, please report whether it works.
+LEDnet Bluetooth-mesh and Wi-Fi controllers are not supported. Bluetooth must be on,
+and the app asks permission the first time. **Not available on Android yet.**
 
 ## Printers
 
-| | How it prints | Photo printers (DNP DS-RX1, DS-RX1HS, DI-RS1) |
+| | How it prints | DNP photo printers (DS-RX1, DS-RX1HS, DI-RS1) |
 |---|---|---|
-| **Mac** | any printer in System Settings | install DNP's Mac driver or Gutenprint: Shutterpop picks the paper size and cuts 4 × 6 sheets into two 2 × 6 strips |
-| **Windows** | any installed printer, through its own driver | install DNP's Windows driver: Shutterpop picks the paper by name; turn on the 2-inch cut in the printer's Printing preferences if the driver has no strip paper |
-| **Linux** | any printer CUPS knows (the desktop's printer settings) | Gutenprint's DS-RX1 driver (`printer-driver-gutenprint`): Shutterpop picks the paper size and cuts strips, as on the Mac |
-| **iPad, iPhone** | AirPrint, over the network only: a printer plugged in by USB is not seen | connect it to an AirPrint print server, or to a Mac sharing it (System Settings › General › Sharing › Printer Sharing); AirPrint can't ask for the cut |
-| **Android** | Android's print window (Mopria or the maker's print service) | share it from a computer or print server on the network |
+| **Mac** | any printer in System Settings | by USB, with DNP's Mac driver or Gutenprint: Shutterpop picks the paper size and cuts 4 × 6 sheets into two 2 × 6 strips |
+| **Windows** | any installed printer | by USB, with DNP's Windows driver: Shutterpop picks the paper by name; turn on the 2-inch cut in the printer's Printing preferences if the driver has no strip paper |
+| **Linux** | any printer CUPS knows | by USB, with Gutenprint's DS-RX1 driver (`printer-driver-gutenprint`): paper size and strip cut as on the Mac |
+| **iPad, iPhone** | AirPrint, over the network | not by USB (see below) |
+| **Android** | Android's print window (Mopria or the maker's print service) | through a computer or print server sharing it on the network |
 
 **iPad and iPhone can't use a printer plugged in by USB.** iPadOS and iOS print only
-through AirPrint, which finds printers on the network, and they don't let apps drive a
-USB printer themselves. A printer connected straight to the iPad or iPhone is never
-seen, whatever the cable or adapter. Put it on the network instead: an AirPrint print
-server (DNP's Wireless Print Server or WCM Plus, AirCastPro, or a Raspberry Pi running
-CUPS), or a Mac sharing it. Strips then come out uncut, two on one 4 × 6 sheet.
-Direct USB printing to DNP printers is planned for iPads with an M-series chip (M1 or
-later): they are the only iPads that allow an app its own USB printer driver.
+through AirPrint, and Shutterpop has no USB printer driver for them. A printer
+connected straight to the iPad is never seen, whatever the cable or adapter. Put it on
+the network instead:
 
-Printing → **Test print** prints the current layout with sample photos.
+- an **AirPrint print server** (DNP's Wireless Print Server or WCM Plus, AirCastPro,
+  or a Raspberry Pi running CUPS), or
+- a **Mac sharing the printer** (System Settings › General › Sharing › Printer
+  Sharing).
+
+AirPrint can't ask for the 2-inch cut, so strips come out two to an uncut 4 × 6
+sheet. On the iPad, **Choose printer…** sends prints straight to one printer; **Ask
+each time** opens the print window for each print.
+
+## Sharing and saving
+
+Every saved, printed or shared photo is kept on the device (see below). On the result
+screen guests can **AirDrop** (Mac) or **Share** (iPad, iPhone, Android), **Print** and
+**Save**. **Guest experience › Final preview** can save each one automatically.
+
+## Running the booth at an event
+
+- **Set a PIN** (Guest experience). With a PIN, the booth can't be closed: the way out
+  is **Exit** and the PIN. If the app is quit or crashes, it opens again on the locked
+  booth.
+- **Mac:** the booth fills the screen with the Dock and menu bar hidden. With a PIN it
+  also turns off app switching, Force Quit, Hide and ⌘Q.
+- **Android:** the booth hides the system bars, and Back does nothing in the booth.
+- **iPad and iPhone:** the screen stays on while Shutterpop is open. To keep guests in
+  the app, use iPadOS's own **Guided Access** (Settings › Accessibility).
+- **Windows and Linux:** with a PIN the booth window can't be closed.
+- Before guests arrive: check **Overview › Before guests arrive**, press **Print
+  test**, and set **Prints for this event** to the paper you have.
+- Keep phones, tablets and laptops on power.
 
 ## Where things are
 
@@ -217,13 +486,45 @@ Printing → **Test print** prints the current layout with sample photos.
 | **iPad, iPhone** | Files › On My iPad (or iPhone) › Shutterpop › Photos | inside the app | Files › On My iPad (or iPhone) › Shutterpop |
 | **Windows** | `Pictures\Shutterpop` | `%APPDATA%\Shutterpop` | with the settings |
 | **Linux** | `~/Pictures/Shutterpop` (your desktop's Pictures folder) | `~/.config/shutterpop` | with the settings |
-| **Android** | Gallery › Pictures › Shutterpop (and the app's own folder) | inside the app | `Android/data/com.gabb96.shutterpop/files` |
+| **Android** | Gallery › Pictures › Shutterpop | inside the app | `Android/data/com.gabb96.shutterpop/files` |
 
-The log records cameras, printers and crashes: attach it to your issue when
-something goes wrong.
+The log records cameras, printers and crashes: attach it when something goes wrong.
+
+## Troubleshooting
+
+- **"Using the demo feed":** no webcam is chosen. Pick one on the Camera page, or press
+  **Refresh** after plugging one in. On a Mac, iPad or iPhone, allow camera access
+  when asked (or in the system's Privacy settings).
+- **"No camera found" with a DSLR:** connect it by USB, turn it on, set its PC /
+  remote mode if it has one, quit other photo apps, then press **Refresh**.
+- **gphoto2 isn't installed** (Mac, Linux): the Camera page says so. On a Mac,
+  **Install gphoto2** runs `brew install gphoto2` in Terminal; on Linux use your
+  package manager. Then press **Check again**.
+- **No phone found on Wi-Fi:** check both are on the same network, the companion is on
+  Wi-Fi, and Shutterpop may use the local network (Mac: System Settings › Privacy &
+  Security › Local Network; iPad: Settings › Privacy & Security › Local Network).
+  Then press **Refresh**.
+- **"The phone refused the pairing code":** type the code on the phone's screen now,
+  check no other Mac or iPad is connected to it, then press **Refresh**.
+- **Android phone on an iPad's cable isn't found:** USB tethering must be on and the
+  cable must carry data. While it works, an **Ethernet** entry appears in the iPad's
+  Settings. If it doesn't (many Samsung phones), the phone tethers in a mode iPadOS
+  doesn't understand: in the companion open **Remote connection › USB cable ›
+  Advanced USB settings** and turn on **Tethering for an iPad (NCM)**, then turn USB
+  tethering off and on again. Some phones ignore it: use Wi-Fi with those. A Mac
+  understands both modes.
+- **Phone live view is black:** check **Live view** is set to the phone, not Webcam.
+- **Phone live view lags:** use the cable or Wi-Fi rather than Bluetooth, and lower
+  **Live view quality** on a busy Wi-Fi.
+- **Strips print together on one sheet:** the printer's driver has no 2-inch cut. On
+  Windows turn the cut on in the printer's Printing preferences; on Mac and Linux use
+  Gutenprint's DS-RX1 driver (its "2x6*2" paper). Over AirPrint the cut isn't
+  possible.
+- **The iPad doesn't see my USB printer:** that's expected; see [Printers](#printers).
+- **A save failed:** Shutterpop says so. Check there's space on the device.
 
 ## Feedback
 
 Open an [issue](https://github.com/gabb96/shutterpop-beta/issues) with your device,
 system version, camera and printer, what you did and what happened. Screenshots and
-the log help a lot.
+the log (`camera.log`, see [Where things are](#where-things-are)) help a lot.
