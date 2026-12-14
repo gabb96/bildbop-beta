@@ -463,8 +463,12 @@ the network instead:
 - a **Mac sharing the printer** (System Settings › General › Sharing › Printer
   Sharing).
 
-AirPrint can't ask for the 2-inch cut, so strips come out two to an uncut 4 × 6
-sheet. On the iPad, **Choose printer…** sends prints straight to one printer; **Ask
+AirPrint can't ask for the 2-inch cut, but a print server that offers 2 × 6 paper
+(such as a DNP print server) can cut: with **Printing › Format** on **Automatic** or
+**2 × 6 strips, cut**, BildBop sends one 2 × 6 strip, and the server prints it twice on
+a 4 × 6 sheet and cuts it. Other printers get both strips on one uncut 4 × 6 sheet.
+For a printer with an `ipp://` address, BildBop sends the print itself as a colour
+JPEG, so it prints in colour; the iPad must be on the same network. On the iPad, **Choose printer…** sends prints straight to one printer; **Ask
 each time** opens the print window for each print.
 
 ## Sharing and saving
@@ -528,8 +532,12 @@ The log records cameras, printers and crashes: attach it when something goes wro
   **Live view quality** on a busy Wi-Fi.
 - **Strips print together on one sheet:** the printer's driver has no 2-inch cut. On
   Windows turn the cut on in the printer's Printing preferences; on Mac and Linux use
-  Gutenprint's DS-RX1 driver (its "2x6*2" paper). Over AirPrint the cut isn't
-  possible.
+  Gutenprint's DS-RX1 driver (its "2x6*2" paper). On an iPad or iPhone, set
+  **Printing › Format** to **2 × 6 strips, cut** with a print server that offers
+  2 × 6 paper.
+- **iPad prints come out grey:** put the iPad on the print server's network, so BildBop
+  can send the print itself in colour; through AirPrint some print servers get grey
+  pages. Check **Printing › Colour** is on **Colour**.
 - **The iPad doesn't see my USB printer:** that's expected; see [Printers](#printers).
 - **A save failed:** BildBop says so. Check there's space on the device.
 
