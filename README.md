@@ -47,7 +47,6 @@ From the [latest release](https://github.com/gabb96/bildbop-beta/releases/latest
 | Windows PC (Intel / AMD) | [BildBop-windows-x64.zip](https://github.com/gabb96/bildbop-beta/releases/latest/download/BildBop-windows-x64.zip) | Windows 10 or 11, 64-bit |
 | Windows on ARM (Snapdragon) | [BildBop-windows-arm64.zip](https://github.com/gabb96/bildbop-beta/releases/latest/download/BildBop-windows-arm64.zip) | Windows 11 on ARM |
 | Linux PC (Intel / AMD) | [BildBop-linux-x64.tar.gz](https://github.com/gabb96/bildbop-beta/releases/latest/download/BildBop-linux-x64.tar.gz) | a desktop with X11 or Wayland and OpenGL; glibc 2.35 or later (Ubuntu 22.04, Debian 12, Fedora 36 …) |
-| Linux on ARM (Raspberry Pi 4 / 5 …) | [BildBop-linux-arm64.tar.gz](https://github.com/gabb96/bildbop-beta/releases/latest/download/BildBop-linux-arm64.tar.gz) | the same, 64-bit |
 | Android phone or tablet | [BildBop-android.apk](https://github.com/gabb96/bildbop-beta/releases/latest/download/BildBop-android.apk) | Android 10 or later |
 
 **BildBop Companion**, to use a phone as the booth's camera (see
