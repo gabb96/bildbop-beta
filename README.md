@@ -1,6 +1,6 @@
-<img src="images/icon.png" width="96" align="right" alt="Shutterpop icon">
+<img src="images/icon.png" width="96" align="right" alt="BildBop icon">
 
-# Shutterpop (beta)
+# BildBop (beta)
 
 A photo booth app for **Mac, iPad, iPhone, Windows, Linux and Android**. Guests
 make photo strips, GIFs and boomerangs; you design the prints and the welcome screen,
@@ -9,9 +9,9 @@ your photos stay on your device.
 
 This guide is for **1.0 Beta 2**. It's a beta: please tell us what works and what
 breaks (which cameras, printers and devices you tried) in
-[Issues](https://github.com/gabb96/shutterpop-beta/issues).
+[Issues](https://github.com/gabb96/bildbop-beta/issues).
 
-The beta is free to download and try. Shutterpop will be a paid app once it leaves
+The beta is free to download and try. BildBop will be a paid app once it leaves
 beta.
 
 ![The Overview page on the Mac](images/mac-overview.png)
@@ -27,7 +27,7 @@ beta.
 - [Setting up an event](#setting-up-an-event)
 - [The pages, one by one](#the-pages-one-by-one)
 - [Cameras](#cameras)
-- [A phone as the camera (Shutterpop Companion)](#a-phone-as-the-camera-shutterpop-companion)
+- [A phone as the camera (BildBop Companion)](#a-phone-as-the-camera-bildbop-companion)
 - [Bluetooth lights](#bluetooth-lights)
 - [Printers](#printers)
 - [Sharing and saving](#sharing-and-saving)
@@ -38,40 +38,40 @@ beta.
 
 ## Download
 
-From the [latest release](https://github.com/gabb96/shutterpop-beta/releases/latest):
+From the [latest release](https://github.com/gabb96/bildbop-beta/releases/latest):
 
 | Device | Download | Needs |
 |---|---|---|
-| Mac (Apple silicon) | [Shutterpop-mac.zip](https://github.com/gabb96/shutterpop-beta/releases/latest/download/Shutterpop-mac.zip) | macOS 11 or later |
-| iPad or iPhone | [Shutterpop.ipa](https://github.com/gabb96/shutterpop-beta/releases/latest/download/Shutterpop.ipa) | iPadOS / iOS 16 or later, sideloaded ([how](#installing-on-ipad-and-iphone)) |
-| Windows PC (Intel / AMD) | [Shutterpop-windows-x64.zip](https://github.com/gabb96/shutterpop-beta/releases/latest/download/Shutterpop-windows-x64.zip) | Windows 10 or 11, 64-bit |
-| Windows on ARM (Snapdragon) | [Shutterpop-windows-arm64.zip](https://github.com/gabb96/shutterpop-beta/releases/latest/download/Shutterpop-windows-arm64.zip) | Windows 11 on ARM |
-| Linux PC (Intel / AMD) | [Shutterpop-linux-x64.tar.gz](https://github.com/gabb96/shutterpop-beta/releases/latest/download/Shutterpop-linux-x64.tar.gz) | a desktop with X11 or Wayland and OpenGL; glibc 2.35 or later (Ubuntu 22.04, Debian 12, Fedora 36 …) |
-| Linux on ARM (Raspberry Pi 4 / 5 …) | [Shutterpop-linux-arm64.tar.gz](https://github.com/gabb96/shutterpop-beta/releases/latest/download/Shutterpop-linux-arm64.tar.gz) | the same, 64-bit |
-| Android phone or tablet | [Shutterpop-android.apk](https://github.com/gabb96/shutterpop-beta/releases/latest/download/Shutterpop-android.apk) | Android 10 or later |
+| Mac (Apple silicon) | [BildBop-mac.zip](https://github.com/gabb96/bildbop-beta/releases/latest/download/BildBop-mac.zip) | macOS 11 or later |
+| iPad or iPhone | [BildBop.ipa](https://github.com/gabb96/bildbop-beta/releases/latest/download/BildBop.ipa) | iPadOS / iOS 16 or later, sideloaded ([how](#installing-on-ipad-and-iphone)) |
+| Windows PC (Intel / AMD) | [BildBop-windows-x64.zip](https://github.com/gabb96/bildbop-beta/releases/latest/download/BildBop-windows-x64.zip) | Windows 10 or 11, 64-bit |
+| Windows on ARM (Snapdragon) | [BildBop-windows-arm64.zip](https://github.com/gabb96/bildbop-beta/releases/latest/download/BildBop-windows-arm64.zip) | Windows 11 on ARM |
+| Linux PC (Intel / AMD) | [BildBop-linux-x64.tar.gz](https://github.com/gabb96/bildbop-beta/releases/latest/download/BildBop-linux-x64.tar.gz) | a desktop with X11 or Wayland and OpenGL; glibc 2.35 or later (Ubuntu 22.04, Debian 12, Fedora 36 …) |
+| Linux on ARM (Raspberry Pi 4 / 5 …) | [BildBop-linux-arm64.tar.gz](https://github.com/gabb96/bildbop-beta/releases/latest/download/BildBop-linux-arm64.tar.gz) | the same, 64-bit |
+| Android phone or tablet | [BildBop-android.apk](https://github.com/gabb96/bildbop-beta/releases/latest/download/BildBop-android.apk) | Android 10 or later |
 
-**Shutterpop Companion**, to use a phone as the booth's camera (see
-[A phone as the camera](#a-phone-as-the-camera-shutterpop-companion)):
+**BildBop Companion**, to use a phone as the booth's camera (see
+[A phone as the camera](#a-phone-as-the-camera-bildbop-companion)):
 
 | Phone | Download | Needs |
 |---|---|---|
-| Android phone | [Shutterpop-Companion-android.apk](https://github.com/gabb96/shutterpop-beta/releases/latest/download/Shutterpop-Companion-android.apk) | Android 13 or later |
-| iPhone | [Shutterpop-Companion.ipa](https://github.com/gabb96/shutterpop-beta/releases/latest/download/Shutterpop-Companion.ipa) | iOS 17 or later, sideloaded like Shutterpop ([how](#installing-on-ipad-and-iphone)) |
+| Android phone | [BildBop-Companion-android.apk](https://github.com/gabb96/bildbop-beta/releases/latest/download/BildBop-Companion-android.apk) | Android 13 or later |
+| iPhone | [BildBop-Companion.ipa](https://github.com/gabb96/bildbop-beta/releases/latest/download/BildBop-Companion.ipa) | iOS 17 or later, sideloaded like BildBop ([how](#installing-on-ipad-and-iphone)) |
 
-Older versions are on the [releases page](https://github.com/gabb96/shutterpop-beta/releases).
+Older versions are on the [releases page](https://github.com/gabb96/bildbop-beta/releases).
 
 None of the apps comes from a store yet, so each system asks once whether to trust it:
 
-- **Mac:** unzip, move Shutterpop to Applications, then right-click it › **Open** ›
-  **Open**. (Or in Terminal: `xattr -dr com.apple.quarantine /Applications/Shutterpop.app`.)
-  To use a phone as the camera over Wi-Fi, allow Shutterpop to find devices on your
+- **Mac:** unzip, move BildBop to Applications, then right-click it › **Open** ›
+  **Open**. (Or in Terminal: `xattr -dr com.apple.quarantine /Applications/BildBop.app`.)
+  To use a phone as the camera over Wi-Fi, allow BildBop to find devices on your
   local network when macOS asks.
 - **iPad and iPhone:** see [Installing on iPad and iPhone](#installing-on-ipad-and-iphone) below.
-- **Windows:** unzip anywhere and run `Shutterpop.exe`. If SmartScreen says "Windows
+- **Windows:** unzip anywhere and run `BildBop.exe`. If SmartScreen says "Windows
   protected your PC", choose **More info › Run anyway**. Nothing else to install.
   (Windows "N" editions need the Media Feature Pack for the camera.)
-- **Linux:** unpack it (`tar xzf Shutterpop-linux-x64.tar.gz`) and run
-  `Shutterpop/shutterpop`, or `Shutterpop/install.sh` to add it to your apps menu (in
+- **Linux:** unpack it (`tar xzf BildBop-linux-x64.tar.gz`) and run
+  `BildBop/bildbop`, or `BildBop/install.sh` to add it to your apps menu (in
   `~/.local`, no root needed). The file picker uses `zenity` or `kdialog`; for a webcam
   your user must be in the `video` group (most desktops already are).
 - **Android:** open the `.apk` on the device and allow your browser or file app to
@@ -80,7 +80,7 @@ None of the apps comes from a store yet, so each system asks once whether to tru
 
 ## Installing on iPad and iPhone
 
-Shutterpop isn't on the App Store yet, so the `.ipa` is installed by *sideloading*: a
+BildBop isn't on the App Store yet, so the `.ipa` is installed by *sideloading*: a
 free tool on your computer signs it with your own Apple ID and puts it on the iPad.
 You need a Mac or a Windows PC, a USB cable for the iPad or iPhone, and an Apple ID
 (a free one works).
@@ -90,22 +90,22 @@ You need a Mac or a Windows PC, a USB cable for the iPad or iPhone, and an Apple
 1. Download and install [Sideloadly](https://sideloadly.io). On Windows, also install
    **iTunes** and **iCloud** from Apple's website (not the Microsoft Store versions):
    Sideloadly needs them to talk to the iPad.
-2. Download `Shutterpop.ipa` from the [latest release](https://github.com/gabb96/shutterpop-beta/releases/latest).
+2. Download `BildBop.ipa` from the [latest release](https://github.com/gabb96/bildbop-beta/releases/latest).
 3. Connect the iPad with the cable, unlock it, and tap **Trust** if it asks whether
    to trust this computer.
 4. Open Sideloadly. Check that your iPad is picked under **iDevice**, drag
-   `Shutterpop.ipa` onto the window, type your Apple ID email under **Apple account**
+   `BildBop.ipa` onto the window, type your Apple ID email under **Apple account**
    and press **Start**. Enter your Apple ID password (and the two-factor code) when
    asked: Sideloadly sends them to Apple only, to get the signing certificate. If you
    prefer, use a second Apple ID made just for this.
-5. When it says **Done**, the Shutterpop icon is on the iPad, but it won't open yet.
+5. When it says **Done**, the BildBop icon is on the iPad, but it won't open yet.
    On the iPad, go to **Settings › General › VPN & Device Management**, tap your
    Apple ID under *Developer App* and tap **Trust**.
 6. **Developer Mode** (iPadOS / iOS 16 and later): go to **Settings › Privacy &
    Security › Developer Mode**, turn it on and let the iPad restart. After the
    restart, tap **Turn On** and enter your passcode. (The switch only appears once a
    sideloaded app is installed.)
-7. Open Shutterpop and allow the camera when asked.
+7. Open BildBop and allow the camera when asked.
 
 **Good to know**
 
@@ -130,7 +130,7 @@ You need a Mac or a Windows PC, a USB cable for the iPad or iPhone, and an Apple
 4. **Design › Welcome screen** (optional): make the first screen guests see your own.
 5. **Look & filters:** a filter, light, green screen, a sticker on every photo.
 6. **Camera:** where the photos come from: a webcam, a camera by USB, or a phone
-   running Shutterpop Companion.
+   running BildBop Companion.
 7. **Guest experience:** how long the finished photo stays on screen, a disclaimer,
    and a **PIN** so guests can't leave the booth.
 8. **Printing** and **Sharing:** the printer, copies, limits, and the share button.
@@ -242,7 +242,7 @@ The preview shows the live view with your settings.
 
 ### Camera
 
-See [Cameras](#cameras) and [A phone as the camera](#a-phone-as-the-camera-shutterpop-companion).
+See [Cameras](#cameras) and [A phone as the camera](#a-phone-as-the-camera-bildbop-companion).
 The page also has **Quality** and **Bluetooth lights**.
 
 **Quality**
@@ -314,7 +314,7 @@ On the **Camera** page, **Photos from** picks where the photos come from:
 
 | | Webcam | Built-in camera | DSLR / mirrorless by USB |
 |---|---|---|---|
-| **Mac** | any | FaceTime camera | gphoto2 (most brands; Shutterpop offers to install it with Homebrew), or Canon, Nikon, Sony or Fujifilm through macOS's own camera support |
+| **Mac** | any | FaceTime camera | gphoto2 (most brands; BildBop offers to install it with Homebrew), or Canon, Nikon, Sony or Fujifilm through macOS's own camera support |
 | **iPad, iPhone** | USB webcams and Android phones in webcam mode (iPad, iPadOS 17 or later) | front and back | Canon, Nikon, Sony or Fujifilm over USB-C (or Apple's camera adapter) |
 | **Windows** | any | laptop camera | through the maker's webcam software (Canon EOS Webcam Utility, Sony Imaging Edge Webcam …), then picked as a webcam |
 | **Linux** | any (Video4Linux2) | laptop camera | gphoto2 (`sudo apt install gphoto2`, most brands) |
@@ -324,7 +324,7 @@ On the **Camera** page, **Photos from** picks where the photos come from:
 the live view**, and **Rotation** for a camera mounted sideways or upside down.
 
 **Flash.** When the camera in use has a flash (the back camera of a phone or tablet,
-mostly), Shutterpop lights it from the last second of the countdown until the photo
+mostly), BildBop lights it from the last second of the countdown until the photo
 is taken. Turn it off with **Camera › Flash**; the switch shows only for a camera with
 a flash.
 
@@ -340,26 +340,26 @@ photos.
 - **Sony:** set the camera's USB connection to **PC Remote** before connecting.
 - **Fujifilm:** turn on **USB tether shooting**. The live view comes from a webcam.
 - Quit Image Capture, Photos and the maker's own app: only one app can use the camera.
-- On Android, tap OK when it asks whether Shutterpop may use the camera.
+- On Android, tap OK when it asks whether BildBop may use the camera.
 
 Nikon, Sony and Fujifilm support hasn't been tried on those cameras yet. If one
 misbehaves, send the log (`camera.log`, see [Where things are](#where-things-are)).
 
-## A phone as the camera (Shutterpop Companion)
+## A phone as the camera (BildBop Companion)
 
 ![The Camera page with Companion chosen](images/mac-camera-companion.png)
 
-On a **Mac** or an **iPad**, a phone running **Shutterpop Companion** can take the
+On a **Mac** or an **iPad**, a phone running **BildBop Companion** can take the
 photos with its own camera, lenses and flash, and stream a sharp live view. It works
-with **Android** (Shutterpop Companion 1.15, Android 13 or later) and **iPhone** (iOS
+with **Android** (BildBop Companion 1.15, Android 13 or later) and **iPhone** (iOS
 17 or later). Windows, Linux and Android booths can't use a phone camera yet.
 
 ### Set it up
 
-1. Install and open Shutterpop Companion on the phone: the APK on Android, the `.ipa`
-   on an iPhone (sideloaded the same way as Shutterpop). Both are in the
+1. Install and open BildBop Companion on the phone: the APK on Android, the `.ipa`
+   on an iPhone (sideloaded the same way as BildBop). Both are in the
    [Download](#download) section.
-2. In Shutterpop, open **Camera** and set **Photos from** to **Companion**.
+2. In BildBop, open **Camera** and set **Photos from** to **Companion**.
 3. Under **Phone**, choose **Android** or **iPhone**. Only phones of that kind are
    listed.
 4. Under **Connect by**, choose the link. Only the links that work between this device
@@ -411,10 +411,10 @@ pick one under **Phone**.
 
 ### Searching and reconnecting
 
-- Shutterpop searches twice. If no phone turns up, it waits: press **Refresh**.
+- BildBop searches twice. If no phone turns up, it waits: press **Refresh**.
 - A connected phone that drops (a cable pulled, Wi-Fi hiccup) is reconnected by
   itself, and a photo in transfer is picked up again.
-- After a crash or a restart, Shutterpop goes back to the last phone it used.
+- After a crash or a restart, BildBop goes back to the last phone it used.
 
 ### Limits
 
@@ -448,14 +448,14 @@ and the app asks permission the first time. **Not available on Android yet.**
 
 | | How it prints | DNP photo printers (DS-RX1, DS-RX1HS, DI-RS1) |
 |---|---|---|
-| **Mac** | any printer in System Settings | by USB, with DNP's Mac driver or Gutenprint: Shutterpop picks the paper size and cuts 4 × 6 sheets into two 2 × 6 strips |
-| **Windows** | any installed printer | by USB, with DNP's Windows driver: Shutterpop picks the paper by name; turn on the 2-inch cut in the printer's Printing preferences if the driver has no strip paper |
+| **Mac** | any printer in System Settings | by USB, with DNP's Mac driver or Gutenprint: BildBop picks the paper size and cuts 4 × 6 sheets into two 2 × 6 strips |
+| **Windows** | any installed printer | by USB, with DNP's Windows driver: BildBop picks the paper by name; turn on the 2-inch cut in the printer's Printing preferences if the driver has no strip paper |
 | **Linux** | any printer CUPS knows | by USB, with Gutenprint's DS-RX1 driver (`printer-driver-gutenprint`): paper size and strip cut as on the Mac |
 | **iPad, iPhone** | AirPrint, over the network | not by USB (see below) |
 | **Android** | Android's print window (Mopria or the maker's print service) | through a computer or print server sharing it on the network |
 
 **iPad and iPhone can't use a printer plugged in by USB.** iPadOS and iOS print only
-through AirPrint, and Shutterpop has no USB printer driver for them. A printer
+through AirPrint, and BildBop has no USB printer driver for them. A printer
 connected straight to the iPad is never seen, whatever the cable or adapter. Put it on
 the network instead:
 
@@ -482,7 +482,7 @@ screen guests can **AirDrop** (Mac) or **Share** (iPad, iPhone, Android), **Prin
 - **Mac:** the booth fills the screen with the Dock and menu bar hidden. With a PIN it
   also turns off app switching, Force Quit, Hide and ⌘Q.
 - **Android:** the booth hides the system bars, and Back does nothing in the booth.
-- **iPad and iPhone:** the screen stays on while Shutterpop is open. To keep guests in
+- **iPad and iPhone:** the screen stays on while BildBop is open. To keep guests in
   the app, use iPadOS's own **Guided Access** (Settings › Accessibility).
 - **Windows and Linux:** with a PIN the booth window can't be closed.
 - Before guests arrive: check **Overview › Before guests arrive**, press **Print
@@ -493,11 +493,11 @@ screen guests can **AirDrop** (Mac) or **Share** (iPad, iPhone, Android), **Prin
 
 | | Photos, prints and GIFs | Events and settings | Log (`camera.log`) |
 |---|---|---|---|
-| **Mac** | `~/Pictures/Shutterpop` | `~/Library/Application Support/Shutterpop` | with the settings |
-| **iPad, iPhone** | Files › On My iPad (or iPhone) › Shutterpop › Photos | inside the app | Files › On My iPad (or iPhone) › Shutterpop |
-| **Windows** | `Pictures\Shutterpop` | `%APPDATA%\Shutterpop` | with the settings |
-| **Linux** | `~/Pictures/Shutterpop` (your desktop's Pictures folder) | `~/.config/shutterpop` | with the settings |
-| **Android** | Gallery › Pictures › Shutterpop | inside the app | `Android/data/com.gabb96.shutterpop/files` |
+| **Mac** | `~/Pictures/BildBop` | `~/Library/Application Support/BildBop` | with the settings |
+| **iPad, iPhone** | Files › On My iPad (or iPhone) › BildBop › Photos | inside the app | Files › On My iPad (or iPhone) › BildBop |
+| **Windows** | `Pictures\BildBop` | `%APPDATA%\BildBop` | with the settings |
+| **Linux** | `~/Pictures/BildBop` (your desktop's Pictures folder) | `~/.config/bildbop` | with the settings |
+| **Android** | Gallery › Pictures › BildBop | inside the app | `Android/data/com.gabb96.bildbop/files` |
 
 The log records cameras, printers and crashes: attach it when something goes wrong.
 
@@ -512,7 +512,7 @@ The log records cameras, printers and crashes: attach it when something goes wro
   **Install gphoto2** runs `brew install gphoto2` in Terminal; on Linux use your
   package manager. Then press **Check again**.
 - **No phone found on Wi-Fi:** check both are on the same network, the companion is on
-  Wi-Fi, and Shutterpop may use the local network (Mac: System Settings › Privacy &
+  Wi-Fi, and BildBop may use the local network (Mac: System Settings › Privacy &
   Security › Local Network; iPad: Settings › Privacy & Security › Local Network).
   Then press **Refresh**.
 - **"The phone refused the pairing code":** type the code on the phone's screen now,
@@ -532,10 +532,10 @@ The log records cameras, printers and crashes: attach it when something goes wro
   Gutenprint's DS-RX1 driver (its "2x6*2" paper). Over AirPrint the cut isn't
   possible.
 - **The iPad doesn't see my USB printer:** that's expected; see [Printers](#printers).
-- **A save failed:** Shutterpop says so. Check there's space on the device.
+- **A save failed:** BildBop says so. Check there's space on the device.
 
 ## Feedback
 
-Open an [issue](https://github.com/gabb96/shutterpop-beta/issues) with your device,
+Open an [issue](https://github.com/gabb96/bildbop-beta/issues) with your device,
 system version, camera and printer, what you did and what happened. Screenshots and
 the log (`camera.log`, see [Where things are](#where-things-are)) help a lot.
