@@ -174,13 +174,26 @@ and redo (⌘Z / Shift ⌘Z, or Ctrl on Windows and Linux).
 - **Templates** starts from a ready-made layout (it replaces the current one; undo
   brings it back). **Save as template** keeps the current layout under a name; it
   then shows under **Templates › Your templates** for every event.
-- **Import design…** uses your own design from Canva or similar: a PNG with a
-  transparent background and the photo spaces left empty (in Canva: Download › PNG ›
-  Transparent background, a Pro option). No transparency? Fill the photo spaces with
-  pure green (`#00FF00`) and use a PNG or JPEG. SVG works too; PDF doesn't. The empty
-  spaces become photo slots in reading order, the design lies on top of the photos,
-  and the paper size comes from the design's shape. A design with no photo spaces
-  becomes the background.
+- **Import design…** uses a whole print you made in Canva or any other editor. The
+  button first shows how the file should look, then opens the file picker:
+  - **File:** PNG (best), JPEG or SVG. Not PDF.
+  - **Size:** the image's shape picks the paper. At print quality (300 pixels per
+    inch): 2 × 6 strip 600 × 1800 px (6 × 2 wide: 1800 × 600); 4 × 6 1200 × 1800 px
+    (landscape 1800 × 1200); 5 × 7 1500 × 2100 px (landscape 2100 × 1500); 5 × 5
+    square 1500 × 1500 px. In Canva, set these as a custom size in pixels. Any other
+    shape becomes a custom paper size.
+  - **Strips:** design one strip only. BildBop prints it twice side by side on a 4 × 6
+    sheet, and the printer cuts them apart.
+  - **Photo spaces:** leave each one empty: see-through in a PNG (in Canva Pro:
+    Download › PNG › tick "Transparent background"). No transparency? Fill them with
+    pure green (`#00FF00`), which also works for JPEG. Each closed space becomes one
+    photo slot, in reading order: top to bottom, then left to right.
+  - **Everything else** (text, frames, logos, backgrounds) prints on top of the photos
+    as designed. A design that is see-through all around (a frame or stickers) goes
+    over your current photo slots; one with no empty spaces becomes the background.
+  - **Names, date and time:** text in the image stays as it is. For text that changes,
+    leave its place empty and, after importing, add a **Text** box there with
+    `{event}`, `{date}` or `{time}` (or any words) in the font and colour you want.
 - **Add:** Photo (a slot), Text, Sticker, Emoji, Image / logo. On iPad, iPhone and
   Android, **From keyboard** puts an emoji or a saved sticker from the keyboard on
   the page.
